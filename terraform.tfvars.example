@@ -1,0 +1,3 @@
+aws_region     = "us-east-1"
+project_name   = "terraform-vpc-ec2"
+allowed_ssh_ip = "YOUR_PUBLIC_IP/32"
