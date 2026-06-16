@@ -14,3 +14,8 @@ variable "allowed_ssh_ip" {
   description = "Your public IP address allowed to SSH into the EC2 instance"
   type        = string
 }
+
+variable "public_key_path" {
+  description = "Path to the public SSH key"
+  type        = string
+}
